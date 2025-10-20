@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Expense</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<h2>Add New Expense</h2>
+
+<form th:action="@{/expenses/add}" th:object="${expense}" method="post">
+    <label>Date:</label>
+    <input type="date" th:field="*{date}" required><br>
+
+    <label>Category:</label>
+    <select th:field="*{category}" required>
+        <option th:each="cat : ${categories}"
+                th:value="${cat}"
+                th:text="${cat.name}"></option>
+    </select><br>
+
+    <label>Description:</label>
+    <input type="text" th:field="*{description}" required><br>
+
+    <label>Amount:</label>
+    <input type="number" th:field="*{amount}" step="0.01" required><br>
+
+    <button type="submit">Add Expense</button>
+</form>
+
+<a th:href="@{/expenses}">Back to List</a>
+</body>
+</html>

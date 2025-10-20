@@ -1,0 +1,41 @@
+databaseChangeLog:
+  - changeSet:
+      id: 4
+      author: gautami
+      changes:
+        - insert:
+            tableName: categories
+            columns:
+              - column:
+                  name: name
+                  value: "Food"
+        - insert:
+            tableName: categories
+            columns:
+              - column:
+                  name: name
+                  value: "Travel"
+        - insert:
+            tableName: categories
+            columns:
+              - column:
+                  name: name
+                  value: "Bills"
+        - insert:
+            tableName: categories
+            columns:
+              - column:
+                  name: name
+                  value: "Entertainment"
+        - insert:
+            tableName: categories
+            columns:
+              - column:
+                  name: name
+                  value: "Health"
+        - insert:
+            tableName: categories
+            columns:
+              - column:
+                  name: name
+                  value: "Others"
